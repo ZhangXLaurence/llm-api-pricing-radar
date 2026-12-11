@@ -1,6 +1,6 @@
 # ⚡ Live LLM API Pricing Dataset & Cloud GPU Break-Even Index
 
-**Auto-Updated Daily** (`2026-12-10`) • Tracking **451** active production LLM endpoints in machine-readable [`JSON`](data/llm_pricing_latest.json) and [`CSV`](data/llm_pricing_latest.csv).
+**Auto-Updated Daily** (`2026-12-11`) • Tracking **441** active production LLM endpoints in machine-readable [`JSON`](data/llm_pricing_latest.json) and [`CSV`](data/llm_pricing_latest.csv).
 
 👉 **Interactive Token Volume vs. Self-Hosted Cloud GPU Break-Even Calculator:** **[https://tokengpuradar.com](https://tokengpuradar.com)**
 
