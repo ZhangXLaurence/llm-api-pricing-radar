@@ -1,6 +1,6 @@
 # ⚡ Live LLM API Pricing Dataset & Cloud GPU Break-Even Index
 
-**Auto-Updated Daily** (`2026-12-11`) • Tracking **441** active production LLM endpoints in machine-readable [`JSON`](data/llm_pricing_latest.json) and [`CSV`](data/llm_pricing_latest.csv).
+**Auto-Updated Daily** (`2026-12-12`) • Tracking **443** active production LLM endpoints in machine-readable [`JSON`](data/llm_pricing_latest.json) and [`CSV`](data/llm_pricing_latest.csv).
 
 👉 **Interactive Token Volume vs. Self-Hosted Cloud GPU Break-Even Calculator:** **[https://tokengpuradar.com](https://tokengpuradar.com)**
 
@@ -19,7 +19,6 @@
 | Model | ID | Context | Input ($/1M) | Output ($/1M) | Blended 3:1 ($/1M) | GPU Break-Even |
 | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
 | Mistral: Mistral Nemo | `mistralai/mistral-nemo` | 131,072 | $0.029 | $0.030 | **$0.029** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
-| NVIDIA: Nemotron 3.5 Lightning | `nvidia/nemotron-3.5-lightning` | 1,048,576 | $0.025 | $0.100 | **$0.044** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
 | Qwen: Qwen4 35B A3B | `qwen/qwen4-35b-a3b` | 1,048,576 | $0.024 | $0.144 | **$0.054** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
 | Qwen: Qwen3.7 Flash | `qwen/qwen3.7-flash` | 1,000,000 | $0.030 | $0.130 | **$0.055** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
 | Meta: Llama 3.1 8B Instruct | `meta-llama/llama-3.1-8b-instruct` | 131,072 | $0.050 | $0.080 | **$0.058** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
@@ -28,9 +27,9 @@
 | DeepSeek: DeepSeek V4 Flash 0731 (batch) | `deepseek/deepseek-v4-flash-0731:batch` | 1,048,576 | $0.048 | $0.144 | **$0.072** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
 | DeepSeek: DeepSeek V4.1 Flash (batch) | `deepseek/deepseek-v4.1-flash:batch` | 1,048,576 | $0.050 | $0.150 | **$0.075** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
 | Mistral: Ministral 3 8B 2512 (batch) | `mistralai/ministral-8b-2512:batch` | 262,144 | $0.075 | $0.075 | **$0.075** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
+| NVIDIA: Nemotron 3.5 Lightning | `nvidia/nemotron-3.5-lightning` | 1,048,576 | $0.050 | $0.160 | **$0.077** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
 | DeepSeek: DeepSeek V4 Flash 0731 | `deepseek/deepseek-v4-flash-0731` | 1,048,576 | $0.060 | $0.180 | **$0.090** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
 | Qwen: Qwen3.5-9B | `qwen/qwen3.5-9b` | 262,144 | $0.085 | $0.125 | **$0.095** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
-| DeepSeek: DeepSeek V4.1 Flash 1017 | `deepseek/deepseek-v4.1-flash-1017` | 1,048,576 | $0.045 | $0.250 | **$0.096** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
 | Mistral: Ministral 3 3B 2512 | `mistralai/ministral-3b-2512` | 131,072 | $0.100 | $0.100 | **$0.100** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
 | Qwen: Qwen4 35B A3B (TEE) | `qwen/qwen4-35b-a3b:tee` | 1,048,576 | $0.039 | $0.290 | **$0.102** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
 | NVIDIA: Nemotron 3 Nano 30B A3B | `nvidia/nemotron-3-nano-30b-a3b` | 262,144 | $0.060 | $0.240 | **$0.105** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
@@ -38,6 +37,7 @@
 | DeepSeek: DeepSeek V4 Flash 0423 | `deepseek/deepseek-v4-flash` | 1,048,576 | $0.090 | $0.180 | **$0.113** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
 | Qwen: Qwen3.5-Flash | `qwen/qwen3.5-flash-02-23` | 1,000,000 | $0.065 | $0.260 | **$0.114** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
 | Meta: Llama 3.2 3B Instruct | `meta-llama/llama-3.2-3b-instruct` | 131,072 | $0.050 | $0.330 | **$0.120** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
+| Qwen: Qwen3 32B | `qwen/qwen3-32b` | 131,072 | $0.080 | $0.280 | **$0.130** | [Calculate GPU Savings →](https://tokengpuradar.com/) |
 
 ## 2. Frontier Proprietary API Pricing Snapshot (OpenAI / Anthropic / Google / xAI)
 
