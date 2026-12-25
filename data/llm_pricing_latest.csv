@@ -1,11 +1,10 @@
 id,name,provider,license_class,input_usd_per_1m,output_usd_per_1m,blended_3to1_usd_per_1m,context_length
+meta-llama/llama-3.1-8b-instruct,Meta: Llama 3.1 8B Instruct,meta-llama,open-weight,0.02,0.04,0.025,131072
 mistralai/mistral-nemo,Mistral: Mistral Nemo,mistralai,open-weight,0.029,0.03,0.0293,131072
 scaledown/summarize,ScaleDown: Summarize,scaledown,proprietary,0.04,0.0,0.03,1000000
 scaledown/extract,ScaleDown: Extract,scaledown,proprietary,0.04,0.0,0.03,1000000
 scaledown/toolcall-fast,ScaleDown: Toolcall Fast,scaledown,proprietary,0.04,0.0,0.03,100000
 z-ai/glm-5.3-flash:batch,Z.ai: GLM 5.3 Flash (batch),z-ai,proprietary,0.023,0.068,0.0343,1048576
-deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,deepseek,open-weight,0.02,0.1,0.04,1048576
-~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,~deepseek,proprietary,0.02,0.1,0.04,1048576
 sao10k/l3-lunaris-8b,Sao10K: Llama 3 8B Lunaris,sao10k,proprietary,0.04,0.05,0.0425,8192
 thinkingmachines/inkling-2-mini,Thinking Machines: Inkling 2 Mini,thinkingmachines,proprietary,0.0248,0.099,0.0433,1048576
 nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,nvidia,open-weight,0.025,0.1,0.0437,262144
@@ -16,14 +15,15 @@ google/gemma-4-26b-a4b-it:tee,Google: Gemma 4 26B A4B  (TEE),google,proprietary,
 qwen/qwen3.7-flash,Qwen: Qwen3.7 Flash,qwen,open-weight,0.03,0.13,0.055,1000000
 openai/gpt-oss-20b,OpenAI: gpt-oss-20b,openai,proprietary,0.03,0.13,0.055,131072
 openai/gpt-oss-120b:batch,OpenAI: gpt-oss-120b (batch),openai,proprietary,0.0296,0.136,0.0562,131072
-meta-llama/llama-3.1-8b-instruct,Meta: Llama 3.1 8B Instruct,meta-llama,open-weight,0.05,0.08,0.0575,131072
 mistralai/mistral-small-24b-instruct-2501,Mistral: Mistral Small 3,mistralai,open-weight,0.05,0.08,0.0575,32768
-deepseek/deepseek-v4.1-flash-1214:batch,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),deepseek,open-weight,0.035,0.133,0.0595,1048576
+deepseek/deepseek-v4.1-flash-1214:batch,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),deepseek,open-weight,0.027,0.159,0.06,1048576
 inference-net/schematron-v2-turbo,Inference.net: Schematron V2 Turbo,inference-net,proprietary,0.03,0.15,0.06,128000
 amazon/nova-micro-v1,Amazon: Nova Micro 1.0,amazon,proprietary,0.035,0.14,0.0613,128000
 tencent/hy4.1-flash,Tencent: Hy4.1 flash,tencent,proprietary,0.035,0.1405,0.0614,1048576
 tencent/hy4-flash,Tencent: Hy4 flash,tencent,proprietary,0.035,0.1405,0.0614,1048576
 mistralai/mistral-5-nano,Mistral: Mistral 5 Nano,mistralai,open-weight,0.042,0.12,0.0615,1048576
+deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,deepseek,open-weight,0.013,0.21,0.0622,1048576
+~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,~deepseek,proprietary,0.013,0.21,0.0622,1048576
 google/gemma-3-4b-it,Google: Gemma 3 4B,google,proprietary,0.05,0.1,0.0625,131072
 deepseek/deepseek-v4.1-flash-1017:batch,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),deepseek,open-weight,0.035,0.149,0.0635,1048576
 qwen/qwen4-35b-a3b:tee,Qwen: Qwen4 35B A3B (TEE),qwen,open-weight,0.029,0.175,0.0655,1048576
@@ -34,6 +34,7 @@ deepseek/deepseek-v4.1-flash:batch,DeepSeek: DeepSeek V4.1 Flash (batch),deepsee
 mistralai/ministral-8b-2512:batch,Mistral: Ministral 3 8B 2512 (batch),mistralai,open-weight,0.075,0.075,0.075,262144
 google/gemma-3-12b-it,Google: Gemma 3 12B,google,proprietary,0.05,0.15,0.075,131072
 tencent/hy-mt2-1.8b,Tencent: Hy-MT2-1.8B,tencent,proprietary,0.044,0.177,0.0773,8192
+google/gemma-4-31b-it,Google: Gemma 4 31B,google,proprietary,0.069,0.115,0.0805,262144
 ibm-granite/granite-4.2-8b,IBM: Granite 4.2 8B,ibm-granite,proprietary,0.06,0.15,0.0825,131072
 microsoft/phi-4,Microsoft: Phi 4,microsoft,open-weight,0.07,0.14,0.0875,16384
 gryphe/mythomax-l2-13b,MythoMax 13B,gryphe,proprietary,0.08,0.11,0.0875,4096
@@ -113,7 +114,6 @@ qwen/qwen3.8-flash,Qwen: Qwen3.8 Flash,qwen,open-weight,0.15,0.47,0.23,1000000
 openai/gpt-5.4-nano:batch,OpenAI: GPT-5.4 Nano (batch),openai,proprietary,0.1,0.625,0.2313,400000
 thinkingmachines/inkling-2-small,Thinking Machines: Inkling 2 Small,thinkingmachines,proprietary,0.15,0.5,0.2375,1048576
 deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,deepseek,open-weight,0.13,0.59,0.245,1048576
-google/gemma-4-31b-it,Google: Gemma 4 31B,google,proprietary,0.2,0.4,0.25,262144
 minimax/minimax-m3.1-flash,MiniMax: MiniMax M3.1 Flash,minimax,proprietary,0.15,0.6,0.2625,1048576
 upstage/solar-pro4,Upstage: Solar Pro 4,upstage,proprietary,0.15,0.6,0.2625,524288
 mistralai/mistral-small-2603,Mistral: Mistral Small 4,mistralai,open-weight,0.15,0.6,0.2625,262144
@@ -156,7 +156,6 @@ deepseek/deepseek-v4.1-flash-1017:tee,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),d
 ~deepseek/deepseek-flash-latest:tee,DeepSeek: DeepSeek Flash Latest (TEE),~deepseek,proprietary,0.21,1.1,0.4325,1048576
 stepfun/step-3.7-flash,StepFun: Step 3.7 Flash,stepfun,proprietary,0.2,1.15,0.4375,256000
 deepseek/deepseek-chat-v3-0324,DeepSeek: DeepSeek V3 0324,deepseek,open-weight,0.25,1.0,0.4375,163840
-z-ai/glm-5.3,Z.ai: GLM 5.3,z-ai,proprietary,0.0774,1.554,0.4466,1048576
 openai/gpt-5.6-luna-pro,OpenAI: GPT-5.6 Luna Pro,openai,proprietary,0.2,1.2,0.45,1050000
 openai/gpt-5.6-luna,OpenAI: GPT-5.6 Luna,openai,proprietary,0.2,1.2,0.45,1050000
 inclusionai/ling-3.2-flash,inclusionAI: Ling 3.2 Flash,inclusionai,proprietary,0.3,0.9,0.45,262144
@@ -197,7 +196,6 @@ xiaomi/mimo-v2.6-flash-mopd,Xiaomi: MiMo-V2.6-Flash-MOPD,xiaomi,proprietary,0.5,
 inclusionai/ling-3.2-air,inclusionAI: Ling 3.2 Air,inclusionai,proprietary,0.5,1.0,0.625,262144
 tencent/hy4,Tencent: Hy4,tencent,proprietary,0.417,1.2505,0.6254,1048576
 qwen/qwen3-vl-235b-a22b-instruct,Qwen: Qwen3 VL 235B A22B Instruct,qwen,open-weight,0.21,1.9,0.6325,262144
-thinkingmachines/inkling-small,Thinking Machines: Inkling Small,thinkingmachines,proprietary,0.45,1.2,0.6375,524288
 qwen/qwen3.5-27b:tee,Qwen: Qwen3.5-27B (TEE),qwen,open-weight,0.225,1.88,0.6387,262144
 meta-llama/llama-3.3-70b-instruct,Meta: Llama 3.3 70B Instruct,meta-llama,open-weight,0.59,0.79,0.64,131072
 google/gemma-2-27b-it,Google: Gemma 2 27B,google,proprietary,0.65,0.65,0.65,8192
@@ -206,9 +204,9 @@ openai/gpt-5.1-codex-mini,OpenAI: GPT-5.1-Codex-Mini,openai,proprietary,0.25,2.0
 openai/gpt-5-mini,OpenAI: GPT-5 Mini,openai,proprietary,0.25,2.0,0.6875,400000
 bytedance-seed/seed-2.0-lite,ByteDance Seed: Seed-2.0-Lite,bytedance-seed,proprietary,0.25,2.0,0.6875,262144
 openai/gpt-4.1-mini,OpenAI: GPT-4.1 Mini,openai,proprietary,0.4,1.6,0.7,1047576
-amazon/ergo-1.0:batch,Amazon Ergo (batch),amazon,proprietary,0.5,1.33,0.7075,1048576
 qwen/qwen3.5-122b-a10b,Qwen: Qwen3.5-122B-A10B,qwen,open-weight,0.26,2.08,0.715,262144
 meta-llama/llama-3.1-70b-instruct,Meta: Llama 3.1 70B Instruct,meta-llama,open-weight,0.72,0.72,0.72,131072
+amazon/ergo-1.0:batch,Amazon Ergo (batch),amazon,proprietary,0.485,1.466,0.7303,1048576
 qwen/qwen3.6-plus,Qwen: Qwen3.6 Plus,qwen,open-weight,0.325,1.95,0.7312,1000000
 z-ai/glm-4.7,Z.ai: GLM 4.7,z-ai,proprietary,0.4,1.75,0.7375,202752
 qwen/qwen-2.5-coder-32b-instruct,Qwen2.5 Coder 32B Instruct,qwen,open-weight,0.66,1.0,0.745,32768
@@ -217,6 +215,7 @@ google/gemini-3.7-flash:batch,Google: Gemini 3.7 Flash (batch),google,proprietar
 google/gemini-3.6-flash:batch,Google: Gemini 3.6 Flash (batch),google,proprietary,0.375,1.875,0.75,1048576
 mistralai/mistral-large-2512,Mistral: Mistral Large 3 2512,mistralai,open-weight,0.5,1.5,0.75,262144
 radixark/daisyrose-27b,RadixArk: DaisyRose 27B,radixark,proprietary,0.2,2.5,0.775,262144
+z-ai/glm-5.3,Z.ai: GLM 5.3,z-ai,proprietary,0.45,2.0,0.8375,1048576
 openai/gpt-5.4-mini:batch,OpenAI: GPT-5.4 Mini (batch),openai,proprietary,0.375,2.25,0.8438,400000
 qwen/qwen3.5-27b,Qwen: Qwen3.5-27B,qwen,open-weight,0.26,2.6,0.845,262144
 google/gemini-3.5-flash-lite,Google: Gemini 3.5 Flash Lite,google,proprietary,0.3,2.5,0.85,1048576
@@ -239,7 +238,7 @@ anthropic/claude-haiku-4.5:batch,Anthropic: Claude Haiku 4.5 (batch),anthropic,p
 aion-labs/aion-2.0,AionLabs: Aion-2.0,aion-labs,proprietary,0.8,1.6,1.0,131072
 perplexity/sonar,Perplexity: Sonar,perplexity,proprietary,1.0,1.0,1.0,127072
 aion-labs/aion-rp-llama-3.1-8b,AionLabs: Aion-RP 1.0 (8B),aion-labs,proprietary,0.8,1.6,1.0,32768
-deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,deepseek,open-weight,0.89,1.5016,1.0429,1048576
+deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,deepseek,open-weight,0.89,1.5069,1.0442,1048576
 mistralai/mistral-large-4-0,Mistral: Mistral Large 4,mistralai,open-weight,0.7,2.1,1.05,1048576
 nex-agi/nex-ic,Nex AGI: Nex-IC,nex-agi,proprietary,0.6,2.4,1.05,262144
 openai/gpt-audio-mini,OpenAI: GPT Audio Mini,openai,proprietary,0.6,2.4,1.05,128000
@@ -353,8 +352,6 @@ perplexity/sonar-reasoning-pro,Perplexity: Sonar Reasoning Pro,perplexity,propri
 perplexity/sonar-deep-research,Perplexity: Sonar Deep Research,perplexity,proprietary,2.0,8.0,3.5,128000
 aion-labs/aion-3.5,AionLabs: Aion 3.5,aion-labs,proprietary,3.0,6.0,3.75,262144
 aion-labs/aion-3.0,AionLabs: Aion-3.0,aion-labs,proprietary,3.0,6.0,3.75,131072
-moonshotai/kimi-k3:tee,MoonshotAI: Kimi K3 (TEE),moonshotai,open-weight,1.85,9.5,3.7625,1048576
-~moonshotai/kimi-latest:tee,MoonshotAI: Kimi Latest (TEE),~moonshotai,proprietary,1.85,9.5,3.7625,1048576
 openai/gpt-6.2-sol-pro,OpenAI: GPT-6.2 Sol Pro,openai,proprietary,2.0,10.0,4.0,1050000
 openai/gpt-6.2-sol,OpenAI: GPT-6.2 Sol,openai,proprietary,2.0,10.0,4.0,1050000
 openai/gpt-6.1-sol-pro,OpenAI: GPT-6.1 Sol Pro,openai,proprietary,2.0,10.0,4.0,1050000
@@ -385,6 +382,8 @@ google/gemini-3.1-pro-preview,Google: Gemini 3.1 Pro Preview,google,proprietary,
 google/gemini-3-pro-image,Google: Nano Banana Pro (Gemini 3 Pro Image),google,proprietary,2.0,12.0,4.5,131072
 google/gemini-3-pro-image-preview,Google: Nano Banana Pro (Gemini 3 Pro Image Preview),google,proprietary,2.0,12.0,4.5,65536
 moonshotai/kimi-k3:batch,MoonshotAI: Kimi K3 (batch),moonshotai,open-weight,2.28,11.4,4.56,1048576
+moonshotai/kimi-k3:tee,MoonshotAI: Kimi K3 (TEE),moonshotai,open-weight,2.3,12.0,4.725,1048576
+~moonshotai/kimi-latest:tee,MoonshotAI: Kimi Latest (TEE),~moonshotai,proprietary,2.3,12.0,4.725,1048576
 openai/gpt-5.3-codex,OpenAI: GPT-5.3-Codex,openai,proprietary,1.75,14.0,4.8125,400000
 openai/gpt-5.2-codex,OpenAI: GPT-5.2-Codex,openai,proprietary,1.75,14.0,4.8125,400000
 openai/gpt-5.2,OpenAI: GPT-5.2,openai,proprietary,1.75,14.0,4.8125,400000
