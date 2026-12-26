@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25",
-  "count": 462,
+  "updated_at": "2026-12-26",
+  "count": 464,
   "models": [
     {
       "id": "meta-llama/llama-3.1-8b-instruct",
@@ -60,6 +60,26 @@
       "input_usd_per_1m": 0.023,
       "output_usd_per_1m": 0.068,
       "blended_3to1_usd_per_1m": 0.0343,
+      "context_length": 1048576
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "provider": "deepseek",
+      "license_class": "open-weight",
+      "input_usd_per_1m": 0.02,
+      "output_usd_per_1m": 0.1,
+      "blended_3to1_usd_per_1m": 0.04,
+      "context_length": 1048576
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "provider": "~deepseek",
+      "license_class": "proprietary",
+      "input_usd_per_1m": 0.02,
+      "output_usd_per_1m": 0.1,
+      "blended_3to1_usd_per_1m": 0.04,
       "context_length": 1048576
     },
     {
@@ -163,6 +183,16 @@
       "context_length": 131072
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "provider": "deepseek",
+      "license_class": "open-weight",
+      "input_usd_per_1m": 0.026,
+      "output_usd_per_1m": 0.151,
+      "blended_3to1_usd_per_1m": 0.0573,
+      "context_length": 1048576
+    },
+    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
       "provider": "mistralai",
@@ -171,16 +201,6 @@
       "output_usd_per_1m": 0.08,
       "blended_3to1_usd_per_1m": 0.0575,
       "context_length": 32768
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "provider": "deepseek",
-      "license_class": "open-weight",
-      "input_usd_per_1m": 0.027,
-      "output_usd_per_1m": 0.159,
-      "blended_3to1_usd_per_1m": 0.06,
-      "context_length": 1048576
     },
     {
       "id": "inference-net/schematron-v2-turbo",
@@ -230,26 +250,6 @@
       "input_usd_per_1m": 0.042,
       "output_usd_per_1m": 0.12,
       "blended_3to1_usd_per_1m": 0.0615,
-      "context_length": 1048576
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "provider": "deepseek",
-      "license_class": "open-weight",
-      "input_usd_per_1m": 0.013,
-      "output_usd_per_1m": 0.21,
-      "blended_3to1_usd_per_1m": 0.0622,
-      "context_length": 1048576
-    },
-    {
-      "id": "~deepseek/deepseek-flash-latest",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "provider": "~deepseek",
-      "license_class": "proprietary",
-      "input_usd_per_1m": 0.013,
-      "output_usd_per_1m": 0.21,
-      "blended_3to1_usd_per_1m": 0.0622,
       "context_length": 1048576
     },
     {
@@ -358,8 +358,8 @@
       "provider": "google",
       "license_class": "proprietary",
       "input_usd_per_1m": 0.069,
-      "output_usd_per_1m": 0.115,
-      "blended_3to1_usd_per_1m": 0.0805,
+      "output_usd_per_1m": 0.116,
+      "blended_3to1_usd_per_1m": 0.0807,
       "context_length": 262144
     },
     {
@@ -371,6 +371,16 @@
       "output_usd_per_1m": 0.15,
       "blended_3to1_usd_per_1m": 0.0825,
       "context_length": 131072
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B ",
+      "provider": "google",
+      "license_class": "proprietary",
+      "input_usd_per_1m": 0.0562,
+      "output_usd_per_1m": 0.1688,
+      "blended_3to1_usd_per_1m": 0.0844,
+      "context_length": 262144
     },
     {
       "id": "microsoft/phi-4",
@@ -441,6 +451,16 @@
       "output_usd_per_1m": 0.23,
       "blended_3to1_usd_per_1m": 0.095,
       "context_length": 128000
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "provider": "deepseek",
+      "license_class": "open-weight",
+      "input_usd_per_1m": 0.045,
+      "output_usd_per_1m": 0.25,
+      "blended_3to1_usd_per_1m": 0.0963,
+      "context_length": 1048576
     },
     {
       "id": "subquadratic/subq-savant-1.5",
@@ -571,16 +591,6 @@
       "output_usd_per_1m": 0.18,
       "blended_3to1_usd_per_1m": 0.1125,
       "context_length": 1048576
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B ",
-      "provider": "google",
-      "license_class": "proprietary",
-      "input_usd_per_1m": 0.075,
-      "output_usd_per_1m": 0.225,
-      "blended_3to1_usd_per_1m": 0.1125,
-      "context_length": 262144
     },
     {
       "id": "qwen/qwen3.5-flash-02-23",
@@ -741,16 +751,6 @@
       "output_usd_per_1m": 0.296,
       "blended_3to1_usd_per_1m": 0.146,
       "context_length": 262144
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "provider": "deepseek",
-      "license_class": "open-weight",
-      "input_usd_per_1m": 0.098,
-      "output_usd_per_1m": 0.294,
-      "blended_3to1_usd_per_1m": 0.147,
-      "context_length": 1048576
     },
     {
       "id": "meta-llama/llama-4-scout",
@@ -1150,6 +1150,16 @@
       "input_usd_per_1m": 0.13,
       "output_usd_per_1m": 0.59,
       "blended_3to1_usd_per_1m": 0.245,
+      "context_length": 1048576
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "provider": "tencent",
+      "license_class": "proprietary",
+      "input_usd_per_1m": 0.15,
+      "output_usd_per_1m": 0.6,
+      "blended_3to1_usd_per_1m": 0.2625,
       "context_length": 1048576
     },
     {
@@ -1730,6 +1740,16 @@
       "input_usd_per_1m": 0.28,
       "output_usd_per_1m": 1.249,
       "blended_3to1_usd_per_1m": 0.5223,
+      "context_length": 1048576
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "provider": "moonshotai",
+      "license_class": "open-weight",
+      "input_usd_per_1m": 0.3,
+      "output_usd_per_1m": 1.2,
+      "blended_3to1_usd_per_1m": 0.525,
       "context_length": 1048576
     },
     {
@@ -2443,16 +2463,6 @@
       "context_length": 1048576
     },
     {
-      "id": "qwen/qwen3.5-397b-a17b",
-      "name": "Qwen: Qwen3.5 397B A17B",
-      "provider": "qwen",
-      "license_class": "open-weight",
-      "input_usd_per_1m": 0.45,
-      "output_usd_per_1m": 3.0,
-      "blended_3to1_usd_per_1m": 1.0875,
-      "context_length": 262144
-    },
-    {
       "id": "google/gemini-3-flash-preview",
       "name": "Google: Gemini 3 Flash Preview",
       "provider": "google",
@@ -2531,6 +2541,16 @@
       "output_usd_per_1m": 2.0,
       "blended_3to1_usd_per_1m": 1.25,
       "context_length": 1000000
+    },
+    {
+      "id": "qwen/qwen3.5-397b-a17b",
+      "name": "Qwen: Qwen3.5 397B A17B",
+      "provider": "qwen",
+      "license_class": "open-weight",
+      "input_usd_per_1m": 0.5,
+      "output_usd_per_1m": 3.6,
+      "blended_3to1_usd_per_1m": 1.275,
+      "context_length": 262144
     },
     {
       "id": "amazon/ergo-1.0:tee",
