@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "count": 464,
   "models": [
     {
@@ -11,26 +11,6 @@
       "output_usd_per_1m": 0.04,
       "blended_3to1_usd_per_1m": 0.025,
       "context_length": 131072
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "provider": "deepseek",
-      "license_class": "open-weight",
-      "input_usd_per_1m": 0.015,
-      "output_usd_per_1m": 0.06,
-      "blended_3to1_usd_per_1m": 0.0262,
-      "context_length": 1048576
-    },
-    {
-      "id": "~deepseek/deepseek-flash-latest",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "provider": "~deepseek",
-      "license_class": "proprietary",
-      "input_usd_per_1m": 0.015,
-      "output_usd_per_1m": 0.06,
-      "blended_3to1_usd_per_1m": 0.0262,
-      "context_length": 1048576
     },
     {
       "id": "mistralai/mistral-nemo",
@@ -123,16 +103,6 @@
       "context_length": 131072
     },
     {
-      "id": "qwen/qwen4-35b-a3b",
-      "name": "Qwen: Qwen4 35B A3B",
-      "provider": "qwen",
-      "license_class": "open-weight",
-      "input_usd_per_1m": 0.02,
-      "output_usd_per_1m": 0.15,
-      "blended_3to1_usd_per_1m": 0.0525,
-      "context_length": 1048576
-    },
-    {
       "id": "upstage/solar-mini-4-5",
       "name": "Upstage: Solar Mini 4.5",
       "provider": "upstage",
@@ -223,16 +193,6 @@
       "context_length": 1048576
     },
     {
-      "id": "tencent/hy4-flash",
-      "name": "Tencent: Hy4 flash",
-      "provider": "tencent",
-      "license_class": "proprietary",
-      "input_usd_per_1m": 0.035,
-      "output_usd_per_1m": 0.1405,
-      "blended_3to1_usd_per_1m": 0.0614,
-      "context_length": 1048576
-    },
-    {
       "id": "mistralai/mistral-5-nano",
       "name": "Mistral: Mistral 5 Nano",
       "provider": "mistralai",
@@ -240,16 +200,6 @@
       "input_usd_per_1m": 0.042,
       "output_usd_per_1m": 0.12,
       "blended_3to1_usd_per_1m": 0.0615,
-      "context_length": 1048576
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "provider": "deepseek",
-      "license_class": "open-weight",
-      "input_usd_per_1m": 0.038,
-      "output_usd_per_1m": 0.135,
-      "blended_3to1_usd_per_1m": 0.0623,
       "context_length": 1048576
     },
     {
@@ -313,14 +263,14 @@
       "context_length": 1048576
     },
     {
-      "id": "google/gemma-4-31b-it",
-      "name": "Google: Gemma 4 31B",
-      "provider": "google",
-      "license_class": "proprietary",
-      "input_usd_per_1m": 0.063,
-      "output_usd_per_1m": 0.106,
-      "blended_3to1_usd_per_1m": 0.0737,
-      "context_length": 262144
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "provider": "deepseek",
+      "license_class": "open-weight",
+      "input_usd_per_1m": 0.05,
+      "output_usd_per_1m": 0.15,
+      "blended_3to1_usd_per_1m": 0.075,
+      "context_length": 1048576
     },
     {
       "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -383,6 +333,16 @@
       "context_length": 131072
     },
     {
+      "id": "tencent/hy4-flash",
+      "name": "Tencent: Hy4 flash",
+      "provider": "tencent",
+      "license_class": "proprietary",
+      "input_usd_per_1m": 0.05,
+      "output_usd_per_1m": 0.2,
+      "blended_3to1_usd_per_1m": 0.0875,
+      "context_length": 1048576
+    },
+    {
       "id": "microsoft/phi-4",
       "name": "Microsoft: Phi 4",
       "provider": "microsoft",
@@ -421,6 +381,16 @@
       "output_usd_per_1m": 0.18,
       "blended_3to1_usd_per_1m": 0.09,
       "context_length": 1048576
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "provider": "google",
+      "license_class": "proprietary",
+      "input_usd_per_1m": 0.079,
+      "output_usd_per_1m": 0.132,
+      "blended_3to1_usd_per_1m": 0.0922,
+      "context_length": 262144
     },
     {
       "id": "prism-ml/ternary-bonsai-2-9b",
@@ -721,6 +691,16 @@
       "output_usd_per_1m": 0.3,
       "blended_3to1_usd_per_1m": 0.1312,
       "context_length": 128000
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "provider": "qwen",
+      "license_class": "open-weight",
+      "input_usd_per_1m": 0.06,
+      "output_usd_per_1m": 0.36,
+      "blended_3to1_usd_per_1m": 0.135,
+      "context_length": 1048576
     },
     {
       "id": "openai/gpt-5-nano",
@@ -1183,16 +1163,6 @@
       "context_length": 400000
     },
     {
-      "id": "thinkingmachines/inkling-2-small",
-      "name": "Thinking Machines: Inkling 2 Small",
-      "provider": "thinkingmachines",
-      "license_class": "proprietary",
-      "input_usd_per_1m": 0.15,
-      "output_usd_per_1m": 0.5,
-      "blended_3to1_usd_per_1m": 0.2375,
-      "context_length": 1048576
-    },
-    {
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "provider": "minimax",
@@ -1603,6 +1573,16 @@
       "context_length": 163840
     },
     {
+      "id": "z-ai/glm-5.3",
+      "name": "Z.ai: GLM 5.3",
+      "provider": "z-ai",
+      "license_class": "proprietary",
+      "input_usd_per_1m": 0.0774,
+      "output_usd_per_1m": 1.554,
+      "blended_3to1_usd_per_1m": 0.4466,
+      "context_length": 1048576
+    },
+    {
       "id": "openai/gpt-5.6-luna-pro",
       "name": "OpenAI: GPT-5.6 Luna Pro",
       "provider": "openai",
@@ -1753,6 +1733,16 @@
       "context_length": 524288
     },
     {
+      "id": "thinkingmachines/inkling-2-small",
+      "name": "Thinking Machines: Inkling 2 Small",
+      "provider": "thinkingmachines",
+      "license_class": "proprietary",
+      "input_usd_per_1m": 0.19,
+      "output_usd_per_1m": 1.5,
+      "blended_3to1_usd_per_1m": 0.5175,
+      "context_length": 1048576
+    },
+    {
       "id": "z-ai/glm-5.3:batch",
       "name": "Z.ai: GLM 5.3 (batch)",
       "provider": "z-ai",
@@ -1793,10 +1783,30 @@
       "context_length": 1048576
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "provider": "deepseek",
+      "license_class": "open-weight",
+      "input_usd_per_1m": 0.3,
+      "output_usd_per_1m": 1.2,
+      "blended_3to1_usd_per_1m": 0.525,
+      "context_length": 1048576
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
       "provider": "deepseek",
       "license_class": "open-weight",
+      "input_usd_per_1m": 0.3,
+      "output_usd_per_1m": 1.2,
+      "blended_3to1_usd_per_1m": 0.525,
+      "context_length": 1048576
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "provider": "~deepseek",
+      "license_class": "proprietary",
       "input_usd_per_1m": 0.3,
       "output_usd_per_1m": 1.2,
       "blended_3to1_usd_per_1m": 0.525,
@@ -2103,6 +2113,16 @@
       "context_length": 262144
     },
     {
+      "id": "amazon/ergo-1.0:batch",
+      "name": "Amazon Ergo (batch)",
+      "provider": "amazon",
+      "license_class": "proprietary",
+      "input_usd_per_1m": 0.467,
+      "output_usd_per_1m": 1.366,
+      "blended_3to1_usd_per_1m": 0.6917,
+      "context_length": 1048576
+    },
+    {
       "id": "openai/gpt-4.1-mini",
       "name": "OpenAI: GPT-4.1 Mini",
       "provider": "openai",
@@ -2111,16 +2131,6 @@
       "output_usd_per_1m": 1.6,
       "blended_3to1_usd_per_1m": 0.7,
       "context_length": 1047576
-    },
-    {
-      "id": "amazon/ergo-1.0:batch",
-      "name": "Amazon Ergo (batch)",
-      "provider": "amazon",
-      "license_class": "proprietary",
-      "input_usd_per_1m": 0.5,
-      "output_usd_per_1m": 1.337,
-      "blended_3to1_usd_per_1m": 0.7092,
-      "context_length": 1048576
     },
     {
       "id": "qwen/qwen3.5-122b-a10b",
@@ -2221,16 +2231,6 @@
       "output_usd_per_1m": 2.5,
       "blended_3to1_usd_per_1m": 0.775,
       "context_length": 262144
-    },
-    {
-      "id": "z-ai/glm-5.3",
-      "name": "Z.ai: GLM 5.3",
-      "provider": "z-ai",
-      "license_class": "proprietary",
-      "input_usd_per_1m": 0.45,
-      "output_usd_per_1m": 2.0,
-      "blended_3to1_usd_per_1m": 0.8375,
-      "context_length": 1048576
     },
     {
       "id": "openai/gpt-5.4-mini:batch",
@@ -2453,16 +2453,6 @@
       "context_length": 32768
     },
     {
-      "id": "deepseek/deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "provider": "deepseek",
-      "license_class": "open-weight",
-      "input_usd_per_1m": 0.89,
-      "output_usd_per_1m": 1.5069,
-      "blended_3to1_usd_per_1m": 1.0442,
-      "context_length": 1048576
-    },
-    {
       "id": "tencent/hy4.1-flash:tee",
       "name": "Tencent: Hy4.1 flash (TEE)",
       "provider": "tencent",
@@ -2503,13 +2493,13 @@
       "context_length": 128000
     },
     {
-      "id": "z-ai/glm-5.2",
-      "name": "Z.ai: GLM 5.2",
-      "provider": "z-ai",
-      "license_class": "proprietary",
-      "input_usd_per_1m": 0.62,
-      "output_usd_per_1m": 2.42,
-      "blended_3to1_usd_per_1m": 1.07,
+      "id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "provider": "deepseek",
+      "license_class": "open-weight",
+      "input_usd_per_1m": 0.9,
+      "output_usd_per_1m": 1.7,
+      "blended_3to1_usd_per_1m": 1.1,
       "context_length": 1048576
     },
     {
@@ -2611,6 +2601,16 @@
       "output_usd_per_1m": 3.5,
       "blended_3to1_usd_per_1m": 1.3475,
       "context_length": 262144
+    },
+    {
+      "id": "z-ai/glm-5.2",
+      "name": "Z.ai: GLM 5.2",
+      "provider": "z-ai",
+      "license_class": "proprietary",
+      "input_usd_per_1m": 0.065,
+      "output_usd_per_1m": 5.2,
+      "blended_3to1_usd_per_1m": 1.3488,
+      "context_length": 1048576
     },
     {
       "id": "minimax/minimax-m4",
