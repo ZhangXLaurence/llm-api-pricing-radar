@@ -9,9 +9,7 @@ google/gemma-3-4b-it,Google: Gemma 3 4B,google,proprietary,0.04,0.05,0.0425,1310
 sao10k/l3-lunaris-8b,Sao10K: Llama 3 8B Lunaris,sao10k,proprietary,0.04,0.05,0.0425,8192
 thinkingmachines/inkling-2-mini,Thinking Machines: Inkling 2 Mini,thinkingmachines,proprietary,0.0248,0.099,0.0433,1048576
 openai/gpt-oss-20b:batch,OpenAI: gpt-oss-20b (batch),openai,proprietary,0.024,0.112,0.046,131072
-deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,deepseek,open-weight,0.03,0.12,0.0525,1048576
 qwen/qwen4-35b-a3b,Qwen: Qwen4 35B A3B,qwen,open-weight,0.02,0.15,0.0525,1048576
-~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,~deepseek,proprietary,0.03,0.12,0.0525,1048576
 upstage/solar-mini-4-5,Upstage: Solar Mini 4.5,upstage,proprietary,0.03,0.12,0.0525,524288
 google/gemma-4-26b-a4b-it:tee,Google: Gemma 4 26B A4B  (TEE),google,proprietary,0.032,0.117,0.0533,262144
 google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,google,proprietary,0.0329,0.1206,0.0548,262144
@@ -23,11 +21,11 @@ mistralai/mistral-small-24b-instruct-2501,Mistral: Mistral Small 3,mistralai,ope
 inference-net/schematron-v2-turbo,Inference.net: Schematron V2 Turbo,inference-net,proprietary,0.03,0.15,0.06,128000
 amazon/nova-micro-v1,Amazon: Nova Micro 1.0,amazon,proprietary,0.035,0.14,0.0613,128000
 tencent/hy4.1-flash,Tencent: Hy4.1 flash,tencent,proprietary,0.035,0.1405,0.0614,1048576
-mistralai/mistral-5-nano,Mistral: Mistral 5 Nano,mistralai,open-weight,0.042,0.12,0.0615,1048576
 deepseek/deepseek-v4.1-flash-1017:batch,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),deepseek,open-weight,0.035,0.149,0.0635,1048576
 qwen/qwen4-35b-a3b:tee,Qwen: Qwen4 35B A3B (TEE),qwen,open-weight,0.029,0.175,0.0655,1048576
 cohere/command-r7b-12-2024,Cohere: Command R7B (12-2024),cohere,proprietary,0.0375,0.15,0.0656,128000
 qwen/qwen4-35b-a3b:batch,Qwen: Qwen4 35B A3B (batch),qwen,open-weight,0.03,0.18,0.0675,1048576
+google/gemma-4-31b-it,Google: Gemma 4 31B,google,proprietary,0.059,0.098,0.0688,262144
 deepseek/deepseek-v4-flash-0731:batch,DeepSeek: DeepSeek V4 Flash 0731 (batch),deepseek,open-weight,0.048,0.144,0.072,1048576
 deepseek/deepseek-v4.1-flash-1214:batch,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),deepseek,open-weight,0.05,0.15,0.075,1048576
 deepseek/deepseek-v4.1-flash:batch,DeepSeek: DeepSeek V4.1 Flash (batch),deepseek,open-weight,0.05,0.15,0.075,1048576
@@ -37,10 +35,10 @@ tencent/hy-mt2-1.8b,Tencent: Hy-MT2-1.8B,tencent,proprietary,0.044,0.177,0.0773,
 nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,nvidia,open-weight,0.05,0.16,0.0775,262144
 ibm-granite/granite-4.2-8b,IBM: Granite 4.2 8B,ibm-granite,proprietary,0.06,0.15,0.0825,131072
 tencent/hy4-flash,Tencent: Hy4 flash,tencent,proprietary,0.05,0.2,0.0875,1048576
+upstage/solar-mini4,Upstage: Solar Mini 4,upstage,proprietary,0.05,0.2,0.0875,524288
 gryphe/mythomax-l2-13b,MythoMax 13B,gryphe,proprietary,0.08,0.11,0.0875,4096
 ~deepseek/deepseek-v4-flash-latest,DeepSeek: DeepSeek V4 Flash Latest,~deepseek,proprietary,0.06,0.18,0.09,1048576
 deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,deepseek,open-weight,0.06,0.18,0.09,1048576
-google/gemma-4-31b-it,Google: Gemma 4 31B,google,proprietary,0.079,0.132,0.0922,262144
 prism-ml/ternary-bonsai-2-9b,PrismML: Ternary Bonsai 2 9B,prism-ml,proprietary,0.08,0.13,0.0925,262144
 qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,qwen,open-weight,0.085,0.125,0.095,262144
 inference-net/schematron-v2-small,Inference.net: Schematron V2 Small,inference-net,proprietary,0.05,0.23,0.095,128000
@@ -61,8 +59,7 @@ qwen/qwen3.5-flash-02-23,Qwen: Qwen3.5-Flash,qwen,open-weight,0.065,0.26,0.1138,
 ~z-ai/glm-flash-latest,Z.ai: GLM Flash Latest,~z-ai,proprietary,0.075,0.25,0.1187,1048576
 z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,z-ai,proprietary,0.075,0.25,0.1187,1048576
 meta-llama/llama-3.2-3b-instruct,Meta: Llama 3.2 3B Instruct,meta-llama,open-weight,0.05,0.33,0.12,131072
-qwen/qwen3-coder-30b-a3b-instruct,Qwen: Qwen3 Coder 30B A3B Instruct,qwen,open-weight,0.07,0.28,0.1225,262144
-mistralai/mistral-5-flash,Mistral: Mistral 5 Flash,mistralai,open-weight,0.084,0.24,0.123,1048576
+mistralai/mistral-5-nano,Mistral: Mistral 5 Nano,mistralai,open-weight,0.084,0.24,0.123,1048576
 bytedance/ui-tars-1.5-7b,ByteDance: UI-TARS 7B ,bytedance,proprietary,0.1,0.2,0.125,128000
 rekaai/reka-flash-3,Reka Flash 3,rekaai,proprietary,0.1,0.2,0.125,65536
 tencent/hy-mt2-30b-a3b,Tencent: Hy-MT2-30B-A3B,tencent,proprietary,0.074,0.295,0.1292,8192
@@ -114,10 +111,14 @@ qwen/qwen3.8-omni-flash,Qwen: Qwen3.8 Omni Flash,qwen,open-weight,0.15,0.47,0.23
 qwen/qwen3.8-flash,Qwen: Qwen3.8 Flash,qwen,open-weight,0.15,0.47,0.23,1000000
 openai/gpt-5.4-nano:batch,OpenAI: GPT-5.4 Nano (batch),openai,proprietary,0.1,0.625,0.2313,400000
 deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,deepseek,open-weight,0.13,0.59,0.245,1048576
+mistralai/mistral-5-flash,Mistral: Mistral 5 Flash,mistralai,open-weight,0.168,0.48,0.246,1048576
+deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,deepseek,open-weight,0.15,0.6,0.2625,1048576
 minimax/minimax-m3.1-flash,MiniMax: MiniMax M3.1 Flash,minimax,proprietary,0.15,0.6,0.2625,1048576
+~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,~deepseek,proprietary,0.15,0.6,0.2625,1048576
 upstage/solar-pro4,Upstage: Solar Pro 4,upstage,proprietary,0.15,0.6,0.2625,524288
 mistralai/mistral-small-2603,Mistral: Mistral Small 4,mistralai,open-weight,0.15,0.6,0.2625,262144
 qwen/qwen3-vl-30b-a3b-instruct,Qwen: Qwen3 VL 30B A3B Instruct,qwen,open-weight,0.15,0.6,0.2625,262144
+qwen/qwen3-coder-30b-a3b-instruct,Qwen: Qwen3 Coder 30B A3B Instruct,qwen,open-weight,0.15,0.6,0.2625,262144
 cohere/command-r-08-2024,Cohere: Command R (08-2024),cohere,proprietary,0.15,0.6,0.2625,128000
 openai/gpt-4o-mini,OpenAI: GPT-4o-mini,openai,proprietary,0.15,0.6,0.2625,128000
 openai/gpt-4o-mini-2024-07-18,OpenAI: GPT-4o-mini (2024-07-18),openai,proprietary,0.15,0.6,0.2625,128000
@@ -215,9 +216,6 @@ meta-llama/llama-3.1-70b-instruct,Meta: Llama 3.1 70B Instruct,meta-llama,open-w
 qwen/qwen3.6-plus,Qwen: Qwen3.6 Plus,qwen,open-weight,0.325,1.95,0.7312,1000000
 z-ai/glm-4.7,Z.ai: GLM 4.7,z-ai,proprietary,0.4,1.75,0.7375,202752
 qwen/qwen-2.5-coder-32b-instruct,Qwen2.5 Coder 32B Instruct,qwen,open-weight,0.66,1.0,0.745,32768
-google/gemini-3.8-flash:batch,Google: Gemini 3.8 Flash (batch),google,proprietary,0.375,1.875,0.75,1048576
-google/gemini-3.7-flash:batch,Google: Gemini 3.7 Flash (batch),google,proprietary,0.375,1.875,0.75,1048576
-google/gemini-3.6-flash:batch,Google: Gemini 3.6 Flash (batch),google,proprietary,0.375,1.875,0.75,1048576
 mistralai/mistral-large-2512,Mistral: Mistral Large 3 2512,mistralai,open-weight,0.5,1.5,0.75,262144
 radixark/daisyrose-27b,RadixArk: DaisyRose 27B,radixark,proprietary,0.2,2.5,0.775,262144
 openai/gpt-5.4-mini:batch,OpenAI: GPT-5.4 Mini (batch),openai,proprietary,0.375,2.25,0.8438,400000
@@ -236,6 +234,7 @@ relace/relace-apply-3,Relace: Relace Apply 3,relace,proprietary,0.85,1.25,0.95,2
 qwen/qwen3.6-27b:tee,Qwen: Qwen3.6 27B (TEE),qwen,open-weight,0.31,3.04,0.9925,262144
 openai/gpt-6.1-terra-pro:batch,OpenAI: GPT-6.1 Terra Pro (batch),openai,proprietary,0.5,2.5,1.0,1050000
 openai/gpt-6.1-terra:batch,OpenAI: GPT-6.1 Terra (batch),openai,proprietary,0.5,2.5,1.0,1050000
+river/river-1-base,River: River-1 Base,river,proprietary,0.5,2.5,1.0,1048576
 bytedance-seed/seed-2-1-turbo,ByteDance Seed: Seed 2.1 Turbo,bytedance-seed,proprietary,0.5,2.5,1.0,262144
 anthropic/claude-haiku-4.5:batch,Anthropic: Claude Haiku 4.5 (batch),anthropic,proprietary,0.5,2.5,1.0,200000
 aion-labs/aion-2.0,AionLabs: Aion-2.0,aion-labs,proprietary,0.8,1.6,1.0,131072
@@ -263,8 +262,9 @@ stepfun/step-5,StepFun: Step 5,stepfun,proprietary,1.0,2.7,1.425,1048576
 google/gemini-helium:batch,Google: Gemini Helium (batch),google,proprietary,0.75,3.75,1.5,1048576
 amazon/ergo-1.0,Amazon Ergo,amazon,proprietary,1.0,3.0,1.5,1048576
 google/gemini-4-hydrogen:batch,Google: Gemini 4 Hydrogen (batch),google,proprietary,0.75,3.75,1.5,1048576
-google/gemini-3.7-flash,Google: Gemini 3.7 Flash,google,proprietary,0.75,3.75,1.5,1048576
-google/gemini-3.6-flash,Google: Gemini 3.6 Flash,google,proprietary,0.75,3.75,1.5,1048576
+google/gemini-3.8-flash:batch,Google: Gemini 3.8 Flash (batch),google,proprietary,0.75,3.75,1.5,1048576
+google/gemini-3.7-flash:batch,Google: Gemini 3.7 Flash (batch),google,proprietary,0.75,3.75,1.5,1048576
+google/gemini-3.6-flash:batch,Google: Gemini 3.6 Flash (batch),google,proprietary,0.75,3.75,1.5,1048576
 mistralai/mistral-medium-3-5:batch,Mistral: Mistral Medium 3.5 (batch),mistralai,open-weight,0.75,3.75,1.5,262144
 relace/relace-search,Relace: Relace Search,relace,proprietary,1.0,3.0,1.5,256000
 google/gemini-nano-banana-3:batch,Google: Nano Banana 3 (batch),google,proprietary,0.75,3.75,1.5,131072
@@ -273,7 +273,6 @@ x-ai/grok-4.20-multi-agent,SpaceXSI: Grok 4.20 Multi-Agent,x-ai,proprietary,1.25
 x-ai/grok-4.20,SpaceXSI: Grok 4.20,x-ai,proprietary,1.25,2.5,1.5625,2000000
 x-ai/grok-4.3,SpaceXSI: Grok 4.3,x-ai,proprietary,1.25,2.5,1.5625,1000000
 deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,deepseek,open-weight,1.3,2.6,1.625,1048576
-google/gemini-3.8-flash,Google: Gemini 3.8 Flash,google,proprietary,0.825,4.125,1.65,1048576
 moonshotai/kimi-k3.1-pro:batch,MoonshotAI: Kimi K3.1 Pro (batch),moonshotai,open-weight,0.372,5.583,1.6747,1048576
 google/gemini-3.5-flash:batch,Google: Gemini 3.5 Flash (batch),google,proprietary,0.75,4.5,1.6875,1048576
 ~openai/gpt-mini-latest,OpenAI: GPT Mini Latest,~openai,proprietary,0.75,4.5,1.6875,400000
@@ -281,6 +280,7 @@ openai/gpt-5.4-mini,OpenAI: GPT-5.4 Mini,openai,proprietary,0.75,4.5,1.6875,4000
 openai/gpt-5.1:batch,OpenAI: GPT-5.1 (batch),openai,proprietary,0.625,5.0,1.7188,400000
 qwen/qwen3.8-max-0902:batch,Qwen: Qwen3.8 Max (0902) (batch),qwen,open-weight,1.15,3.45,1.725,262144
 openai/gpt-4.1:batch,OpenAI: GPT-4.1 (batch),openai,proprietary,1.0,4.0,1.75,1047576
+z-ai/glm-5.1,Z.ai: GLM 5.1,z-ai,proprietary,1.19,3.74,1.8275,204800
 baidu/ernie-light-dt-1.0-intl,Baidu: ERNIE-Light-DT-1.0,baidu,proprietary,1.13,3.94,1.8325,1024000
 z-ai/glm-5v-turbo,Z.ai: GLM 5V Turbo,z-ai,proprietary,1.2,4.0,1.9,202752
 writer/palmyra-x5,Writer: Palmyra X5,writer,proprietary,0.6,6.0,1.95,1040000
@@ -329,6 +329,8 @@ sakana/sakana-namazu,Sakana: Sakana Namazu,sakana,proprietary,1.9,6.0,2.925,2621
 google/gemini-helium,Google: Gemini Helium,google,proprietary,1.5,7.5,3.0,1048576
 google/gemini-4-neon:batch,Google: Gemini 4 Neon (batch),google,proprietary,1.5,7.5,3.0,1048576
 google/gemini-4-hydrogen,Google: Gemini 4 Hydrogen,google,proprietary,1.5,7.5,3.0,1048576
+google/gemini-3.7-flash,Google: Gemini 3.7 Flash,google,proprietary,1.5,7.5,3.0,1048576
+google/gemini-3.6-flash,Google: Gemini 3.6 Flash,google,proprietary,1.5,7.5,3.0,1048576
 ~google/gemini-flash-latest,Google: Gemini Flash Latest,~google,proprietary,1.5,7.5,3.0,1048576
 sakana/fugu-max,Sakana: Fugu Max,sakana,proprietary,2.0,6.0,3.0,1000000
 qwen/qwen3.8-max-0902,Qwen: Qwen3.8 Max (0902),qwen,open-weight,2.0,6.0,3.0,1000000
@@ -342,8 +344,8 @@ mistralai/mistral-medium-3-5,Mistral: Mistral Medium 3.5,mistralai,open-weight,1
 google/gemini-nano-banana-3,Google: Nano Banana 3,google,proprietary,1.5,7.5,3.0,131072
 mistralai/pixtral-large-2502,Mistral: Pixtral Large 2502,mistralai,open-weight,2.0,6.0,3.0,128000
 google/gemini-nano-banana-2.1,Google: Nano Banana 2.1,google,proprietary,1.5,7.5,3.0,65536
-z-ai/glm-5.1,Z.ai: GLM 5.1,z-ai,proprietary,1.95,6.2,3.0125,204800
 z-ai/glm-5.1:tee,Z.ai: GLM 5.1 (TEE),z-ai,proprietary,1.95,6.2,3.0125,202752
+google/gemini-3.8-flash,Google: Gemini 3.8 Flash,google,proprietary,1.65,8.25,3.3,1048576
 google/gemini-3.5-flash,Google: Gemini 3.5 Flash,google,proprietary,1.5,9.0,3.375,1048576
 google/gemini-omni-1.2-flash,Google: Gemini Omni 1.2 Flash,google,proprietary,1.5,9.0,3.375,131072
 google/gemini-omni-1.1-flash,Google: Gemini Omni 1.1 Flash,google,proprietary,1.5,9.0,3.375,131072
